@@ -4,7 +4,7 @@ Senior Java Engineer specializing in event-driven systems,
 distributed architecture, and data pipelines.
 
 **Core stack**
-- Java 17+ · Spring Boot · Spring WebFlux
+- Java 21 · Spring Boot · Spring WebFlux
 - Apache Kafka · Debezium CDC · Confluent Schema Registry
 - GraphQL · REST APIs · Microservices
 - Databricks · PostgreSQL · Docker
