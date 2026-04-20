@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi, I'm Jameson Michel 👋
 
-<!--
-**james-own/james-own** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Java Engineer specializing in event-driven systems, 
+distributed architecture, and data pipelines.
 
-Here are some ideas to get you started:
+**Core stack**
+- Java 17+ · Spring Boot · Spring WebFlux
+- Apache Kafka · Debezium CDC · Confluent Schema Registry
+- GraphQL · REST APIs · Microservices
+- Databricks · PostgreSQL · Docker
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Currently building**
+- 🔧 Senlyr — AI-powered PR review agent for Java/Spring Boot teams
+- 📱 Nutriz — Fitness & nutrition app for the Chilean market
+
+**Currently learning**
+- AWS Solutions Architect Associate
+
+📍 Santiago, Chile · Open to senior remote roles
